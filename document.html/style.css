@@ -1,0 +1,28 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #9C27B0;
+}
+img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    grid-template-rows: auto 300px auto;
+    margin: 2rem auto;
+    max-width: 800px;
+    grid-gap: 1rem;
+    justify-content: center;
+}
+.item_list img{
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+    overflow: hidden;
+}
